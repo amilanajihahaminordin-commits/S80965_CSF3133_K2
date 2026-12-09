@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 7 - Personal Portfolio & Web Design</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome Icons for Profile Card -->
+  <link rel="stylesheet" href="https://cloudflare.com" />
+</head>
+<body>
+
+  <!-- Top Page Scroll Progress Bar (6. Progress Bar - Page Scroll Indicator) -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- =========================================================
+       3. SIDE NAVIGATION BAR
+       ========================================================= -->
+  <nav class="sidenav">
+    <div class="nav-brand">
+      <h2>`Amila Najihah</h2>
+      <span>Web Developer</span>
+    </div>
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#gallery" class="nav-link">Project Gallery</a>
+    <a href="#profile" class="nav-link">About &amp; Skills</a>
+    <a href="#faq" class="nav-link">FAQs</a>
+    <a href="#portal" class="nav-link">Client Login</a>
+  </nav>
+
+  <!-- =========================================================
+       MAIN CONTENT AREA
+       ========================================================= -->
+  <div class="main-content">
+
+    <!-- 1. TRANSPARENT IMAGE TEXT (HERO BANNER) -->
+    <header id="home" class="hero-container">
+      <div class="hero-overlay-text">
+        <h1>Designing Modern &amp; Interactive Web Experiences</h1>
+        <p>Creative Front-End Developer &bull; UI/UX Enthusiast &bull; CSF3133 Lab Exercise 7</p>
+      </div>
+    </header>
+
+    <!-- 4. AUTOMATIC SLIDESHOW -->
+    <section id="gallery" class="section-block">
+      <h2>Featured Project Showcase</h2>
+      <p class="section-subtitle">Automated gallery highlighting recent web design and interface projects.</p>
+
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="image 3.jpg" alt="Analytics Dashboard UI" />
+          <div class="slide-caption">01 / 03 &mdash; Responsive Analytics Dashboard</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="image 4.jpg" alt="Clean Code Architecture" />
+          <div class="slide-caption">02 / 03 &mdash; Full-Stack Web Application</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="image 5.jpg" alt="Creative Studio Landing Page" />
+          <div class="slide-caption">03 / 03 &mdash; Minimalist Portfolio &amp; Brand Identity</div>
+        </div>
+
+        <!-- Previous / Next Controls -->
+        <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
+      </div>
+
+      <!-- Slideshow Dots -->
+      <div class="dots-container">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </section>
+
+    <!-- 5. PROFILE CARD & 6. PROGRESS BAR (SKILL LEVELS) -->
+    <section id="profile" class="section-block alt-bg">
+  <h2>Developer Profile &amp; Skill Progress</h2>
+  <div class="profile-skills-grid">
+
+
+        <!-- 5. Profile Card -->
+        <div class="profile-card">
+          <img src="image 6.jpg" alt="`Amila Najihah Profile Photo" class="profile-img" />
+          <h3>AMILA NAJIHAH</h3>
+          <p class="profile-title">Front-End Web Developer</p>
+          <p class="profile-desc">
+            Passionate about crafting accessible, responsive websites using semantic HTML, modern CSS, and interactive JavaScript.
+          </p>
+          <div class="social-icons">
+            <a href="#profile" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#profile" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#profile" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#profile" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+          <a href="#portal" class="contact-btn">Get In Touch</a>
+        </div>
+
+        <!-- 6. Progress Bar (Interactive Skill Bars) -->
+        <div class="skills-card">
+          <h3>Technical Proficiency &amp; Project Completion</h3>
+          <p class="skills-intro">Click "Animate Progress" to trigger dynamic skill level updates.</p>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>HTML5 &amp; Semantic Structure</span>
+              <span class="skill-percent" data-target="95">95%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="95%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>CSS3, Flexbox &amp; Responsive Design</span>
+              <span class="skill-percent" data-target="90">90%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="90%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>JavaScript DOM &amp; Interactivity</span>
+              <span class="skill-percent" data-target="85">85%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="85%"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>Lab 7 Project Completion</span>
+              <span class="skill-percent" data-target="100">100%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-width="100%"></div>
+            </div>
+          </div>
+
+          <button type="button" id="animateSkillsBtn" class="action-btn">Animate Progress Bars</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. COLLAPSIBLE SECTION (FAQs) -->
+    <section id="faq" class="section-block">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">
+        <span>What technologies were used to build this portfolio?</span>
+        <span class="icon">+</span>
+      </button>
+      <div class="collapsible-content">
+        <p>
+          This website is built using pure HTML5 for structure, external CSS3 (Flexbox, Grid, and keyframe animations) for styling, and vanilla JavaScript for interactive features without external frameworks.
+        </p>
+      </div>
+
+      <button type="button" class="collapsible">
+        <span>How does the automatic slideshow work?</span>
+        <span class="icon">+</span>
+      </button>
+      <div class="collapsible-content">
+        <p>
+          JavaScript uses <code>setInterval()</code> to cycle through project slides automatically every 4 seconds, while also allowing manual navigation using the next/previous arrows or indicator dots.
+        </p>
+      </div>
+
+      <button type="button" class="collapsible">
+        <span>Is this layout mobile-friendly?</span>
+        <span class="icon">+</span>
+      </button>
+      <div class="collapsible-content">
+        <p>
+          Yes! Responsive CSS media queries automatically adapt the side navigation bar, profile grid, slideshow, and login overlay for tablets and smartphones.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. FORM ON IMAGE (CLIENT & MEMBER LOGIN) -->
+    <section id="portal" class="section-block alt-bg">
+      <h2>Client &amp; Member Portal</h2>
+      <div class="form-bg-container">
+        <form class="login-form" id="loginForm">
+          <h3>Member Sign In</h3>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="AMILA@portfolio.com" required />
+
+          <label for="psw">Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="psw" placeholder="Enter your password" required />
+            <button type="button" id="togglePassword" class="toggle-btn">Show</button>
+          </div>
+
+          <button type="submit" class="submit-btn">Login</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 Alex Rivera Portfolio &bull; CSF3133 Lab Exercise 7</p>
+    </footer>
+
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
